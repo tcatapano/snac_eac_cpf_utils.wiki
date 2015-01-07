@@ -11,5 +11,5 @@ Format: net.sf.saxon.Transform options params
 Options available: -? -a -catalog -config -cr -dtd -expand -explain -ext -im -init -it -l -m -now -o -opt -or -outval -p -r -repeat -s -sa -strip -t -T -threads -TJ -TP -traceout -tree -u -val -versionmsg -warnings -x -xi -xmlversion -xsd -xsdversion -xsiloc -xsl -xsltversion -y
 Use -XYZ:? for details of option XYZ
 
-:~/Github/snac_eac_cpf_utils$ saxon.sh -?
-saxon.sh: command not found
+`:~/Github/snac_eac_cpf_utils$ saxon.sh -?
+saxon.sh: command not found`
