@@ -14,8 +14,8 @@ Use -XYZ:? for details of option XYZ
 `:~/Github/snac_eac_cpf_utils$ saxon.sh -?
 saxon.sh: command not found`
 
-> I/O error reported by XML parser processing file:/home/thc4/Github/snac_eac_cpf_utils/geonames_places.xml: /home/thc4/Github/snac_eac_cpf_utils/geonames_places.xml (No such file or directory)
+` I/O error reported by XML parser processing file:/home/thc4/Github/snac_eac_cpf_utils/geonames_places.xml: /home/thc4/Github/snac_eac_cpf_utils/geonames_places.xml (No such file or directory)`
 
-> I/O error reported by XML parser processing file:/home/thc4/Github/snac_eac_cpf_utils/vocabularylanguages.rdf: /home/thc4/Github/snac_eac_cpf_utils/vocabularylanguages.rdf (No such file or directory)
+`I/O error reported by XML parser processing file:/home/thc4/Github/snac_eac_cpf_utils/vocabularylanguages.rdf: /home/thc4/Github/snac_eac_cpf_utils/vocabularylanguages.rdf (No such file or directory)`
 
-> I/O error reported by XML parser processing file:/home/thc4/Github/snac_eac_cpf_utils/relatorList.xml: /home/thc4/Github/snac_eac_cpf_utils/relatorList.xml (No such file or directory)
+`I/O error reported by XML parser processing file:/home/thc4/Github/snac_eac_cpf_utils/relatorList.xml: /home/thc4/Github/snac_eac_cpf_utils/relatorList.xml (No such file or directory)`
